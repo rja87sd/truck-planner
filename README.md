@@ -13,3 +13,4 @@ The user can pick any city from the dropdown list, and set a number of days, and
 Open-Meteo forecast: https://open-meteo.com/en/docs
 
 ## Live site
+https://rja87sd.github.io/truck-planner/
